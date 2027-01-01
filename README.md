@@ -1,87 +1,84 @@
-# GLOBE TREKKER — Discover the World's Hidden Wonders
 
-A static travel inspiration landing page built with pure HTML and CSS.
+# Artist Era — Art Supplies Store
+Artist Era is a responsive Persian RTL storefront concept for an online art and drawing supplies shop. It is built with React and Vite, with a calm editorial visual direction inspired by independent art and stationery stores.
 
-It showcases top destinations, latest travel stories, and user highlights in a clean, modern layout.
+## Preview
+The interface includes a product catalogue, category filters, sorting, search, wishlist interactions, a shopping cart drawer, an editorial brand story, an inspiration journal, and a newsletter form.
 
----
+## Features
 
-##  Live Demo
+- Responsive layouts for desktop, tablet, and mobile.
+- Persian language interface with right-to-left layout.
+- Product catalogue with category filtering and sorting.
+- Live product search.
+- Add-to-cart controls, quantity updates, item removal, and cart total.
+- Wishlist toggle with a live item count.
+- Newsletter form with basic client-side validation.
+- Animated product cards, hover states, floating details, and drawer transitions.
+- Reduced-motion accessibility support.
+- Product data separated from UI components for easier extension.
 
-Open `Index.html` in any browser to view the page locally.
+## Tech stack
 
-No server or build tools required.
+- React 18
+- Vite
+- JavaScript (ES modules)
+- CSS
+- Lucide React icons
 
----
+## Getting started
 
-##  Features
+You need Node.js 18 or newer.
 
-- Responsive grid layout that adapts to mobile, tablet, and desktop screens
+```bash
+npm install
+npm run dev
+```
 
-- Hero section with a call-to-action and image grid
+Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-- Top destinations carousel-style grid
+To create a production build:
 
-- Latest stories with featured article and side list
+```bash
+npm run build
+npm run preview
+```
 
-- "Trekker's Highlights" review card with media
+## Project structure
 
-- Newsletter sign-up section
+```text
+artist-era-store/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── data.js
+│   ├── main.jsx
+│   └── styles.css
+├── index.html
+├── package.json
+├── LICENSE
+└── README.md
+```
 
-- Fully styled footer with navigation and social icons
+## Images
 
-- Smooth hover animations on cards and images
+The demo uses remotely hosted photographs from Unsplash via `images.unsplash.com`. They are loaded from the image host at runtime, so an internet connection is required. Image URLs are centralized in `src/data.js` for product cards; editorial and hero images are referenced in `src/App.jsx`.
 
-- Clean typography and accessible color palette
+Before using this project commercially, review the relevant image pages and the [Unsplash License](https://unsplash.com/license), and replace any image that does not fit your intended use. The product photos are illustrative placeholders, not photographs of actual inventory.
 
----
+## Important notes
+This is a front-end portfolio project. The cart and newsletter interactions are client-side demonstrations only. No real checkout, payment gateway, inventory API, authentication, or email subscription backend is connected.
 
-##  Tech Stack
+For a production store, consider adding:
+- A backend API and database for products and orders.
+- Authentication and customer accounts.
+- A payment provider and secure checkout flow.
+- Server-side validation, stock management, and order emails.
+- Real product photography and shipping/return policies.
 
-- **HTML5** — semantic markup
+## License
+This project is released under the MIT License. See [LICENSE](./LICENSE).
 
-- **CSS3** — custom properties, flexbox, grid, responsive design
 
-- **Placeholder images** — supplied via picsum.photos
 
----
-
-## 🚀 How to Use
-
-1. Download or clone this repository.
-
-2. Open `Index.html` in your preferred web browser.
-
-3. Browse the page — all links and buttons are static (UI demo).
-
----
-
-## 🎨 Design Notes
-
-- Color palette defined in CSS variables (`:root`)
-
-- Font family: _Segoe UI / Helvetica Neue / Arial_ (system fonts)
-
-- Interactive elements (buttons, cards, images) have hover states
-
-- Fully responsive with breakpoints at `1024px`, `840px`, and `600px`
-
----
-
-## 📸 Image Credits
-
-All images are placeholder photos from [picsum.photos](https://picsum.photos) with deterministic seeds for consistent display.
-
----
-
-## 📬 Contact
-
-This is a front-end UI concept. For any questions or feedback, feel free to open an issue or reach out via the repository.
-
----
-
-## 📄 License
-
-This project is free to use for learning or portfolio purposes.
-
-No attribution required.
+## Darya Kordeh
